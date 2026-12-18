@@ -9,7 +9,7 @@ Neighbors open a web page, enter the code you give them, and tap a button. Your 
 never has to be reachable from the internet: it checks the page for new requests.
 
 You need two free things: a **Cloudflare** account (for the neighbors' page) and
-FPP 8 or newer. Setup takes about 10 minutes.
+FPP 10 or newer. Setup takes about 10 minutes.
 
 ---
 
