@@ -1,0 +1,23 @@
+{
+  "repoName": "neighborly",
+  "name": "Neighborly",
+  "author": "Chris Sepesy",
+  "description": "Lets neighbors tap a button on a website to play a short announcement (turn off your headlights, move your car) over the show. The song keeps playing at a lower volume while the announcement plays.",
+  "homeURL": "https://github.com/csepesy/neighborly",
+  "srcURL": "https://github.com/csepesy/neighborly.git",
+  "bugURL": "https://github.com/csepesy/neighborly/issues",
+  "allowUpdates": 1,
+  "versions": [
+    {
+      "minFPPVersion": "8.0",
+      "maxFPPVersion": "0",
+      "branch": "main",
+      "sha": "",
+      "dependencies": {
+        "plugins": [],
+        "packages": [],
+        "scripts": []
+      }
+    }
+  ]
+}

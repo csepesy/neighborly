@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Neighborly",
+    "description": "Turn Neighborly on or off. Put \"On\" at the start of your show playlist and \"Off\" at the end, so neighbors can only send announcements while the show runs.",
+    "script": "neighborly.sh",
+    "args": [
+      {
+        "name": "State",
+        "description": "On or Off",
+        "type": "string",
+        "optional": false,
+        "contentList": ["On", "Off"],
+        "default": "On"
+      }
+    ]
+  }
+]

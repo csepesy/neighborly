@@ -1,0 +1,12 @@
+name = "neighborly"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+# Cloudflare creates this database for you when you use the Deploy to Cloudflare button.
+[[d1_databases]]
+binding = "DB"
+database_name = "neighborly"
+
+[vars]
+SHOW_NAME = "Neighborly"
+COOLDOWN_SECONDS = "120"

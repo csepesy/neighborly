@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+website/.dev.vars
+website/.wrangler/
+website/node_modules/
